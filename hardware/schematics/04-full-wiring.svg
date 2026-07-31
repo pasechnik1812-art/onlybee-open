@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="730" viewBox="0 0 680 730" role="img">
+<title>Плата ESP32 DevKit v1: фактическая раскладка выводов и подключение модулей</title>
+<desc>В центре плата ESP32 DevKit v1 на 30 выводов, разъём USB снизу. Левый ряд сверху вниз: EN, VP, VN, D34, D35, D32, D33, D25, D26, D27, D14, D12, D13, GND, VIN. Правый ряд сверху вниз: D23, D22, TX0, RX0, D21, D19, D18, D5, D17, D16, D4, D2, D15, GND, 3V3. Слева подключены делитель замера батареи к D34 и три кнопки к D32, D33 и D25. Справа: экран LCD по шине I2C к D22 и D21, модуль HX711 к D19 и D18, модуль GSM к D5, D17 и D16, датчики температуры DS18B20 к D4. Снизу блок питания подаёт 3V3 и землю.</desc>
+<style>
+svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff}
+.w{fill:none;stroke:#3d4450;stroke-width:1.5}
+.box{fill:#fbfbfc;stroke:#3d4450;stroke-width:1.5}
+.th{font-size:14px;font-weight:500;fill:#14181f}
+.ts{font-size:12px;font-weight:400;fill:#4d5663}
+</style>
+
+<text class="th" x="340" y="38" text-anchor="middle">Плата ESP32 DevKit v1: раскладка выводов и подключения</text>
+<text class="ts" x="340" y="58" text-anchor="middle">ульевые весы onlybee.ai · схема 4 из 6</text>
+<text class="ts" x="340" y="82" text-anchor="middle">D&lt;n&gt; = GPIO&lt;n&gt; · VP = GPIO36 · VN = GPIO39 · TX0 = GPIO1 · RX0 = GPIO3</text>
+
+<g class="w">
+<path d="M250 235 L230 235"/>
+<path d="M250 295 L230 295 M250 325 L230 325 M250 355 L230 355"/>
+<path d="M430 175 L450 175 M430 265 L450 265"/>
+<path d="M430 295 L450 295 M430 325 L450 325"/>
+<path d="M430 355 L450 355 M430 385 L450 385 M430 415 L450 415"/>
+<path d="M430 445 L450 445"/>
+<path d="M250 535 L230 535 L230 640"/>
+<path d="M430 565 L455 565 L455 625 L300 625 L300 640"/>
+</g>
+
+<rect class="box" x="250" y="110" width="180" height="490" rx="6"/>
+<rect class="box" x="295" y="140" width="90" height="150" rx="2"/>
+<rect class="box" x="315" y="600" width="45" height="16" rx="2"/>
+
+<g class="box">
+<circle cx="250" cy="145" r="4.5"/><circle cx="250" cy="175" r="4.5"/><circle cx="250" cy="205" r="4.5"/><circle cx="250" cy="235" r="4.5"/><circle cx="250" cy="265" r="4.5"/><circle cx="250" cy="295" r="4.5"/><circle cx="250" cy="325" r="4.5"/><circle cx="250" cy="355" r="4.5"/><circle cx="250" cy="385" r="4.5"/><circle cx="250" cy="415" r="4.5"/><circle cx="250" cy="445" r="4.5"/><circle cx="250" cy="475" r="4.5"/><circle cx="250" cy="505" r="4.5"/><circle cx="250" cy="535" r="4.5"/><circle cx="250" cy="565" r="4.5"/>
+<circle cx="430" cy="145" r="4.5"/><circle cx="430" cy="175" r="4.5"/><circle cx="430" cy="205" r="4.5"/><circle cx="430" cy="235" r="4.5"/><circle cx="430" cy="265" r="4.5"/><circle cx="430" cy="295" r="4.5"/><circle cx="430" cy="325" r="4.5"/><circle cx="430" cy="355" r="4.5"/><circle cx="430" cy="385" r="4.5"/><circle cx="430" cy="415" r="4.5"/><circle cx="430" cy="445" r="4.5"/><circle cx="430" cy="475" r="4.5"/><circle cx="430" cy="505" r="4.5"/><circle cx="430" cy="535" r="4.5"/><circle cx="430" cy="565" r="4.5"/>
+</g>
+
+<rect class="box" x="40" y="210" width="190" height="50" rx="4"/>
+<rect class="box" x="40" y="280" width="190" height="90" rx="4"/>
+<rect class="box" x="450" y="160" width="190" height="120" rx="4"/>
+<rect class="box" x="450" y="285" width="190" height="55" rx="4"/>
+<rect class="box" x="450" y="345" width="190" height="85" rx="4"/>
+<rect class="box" x="450" y="435" width="190" height="55" rx="4"/>
+<rect class="box" x="90" y="640" width="240" height="60" rx="4"/>
+
+<text class="ts" x="340" y="215" text-anchor="middle" transform="rotate(-90 340 215)">ESP32-WROOM-32</text>
+<text class="ts" x="368" y="613">USB</text>
+
+<text class="ts" x="262" y="149">EN</text>
+<text class="ts" x="262" y="179">VP</text>
+<text class="ts" x="262" y="209">VN</text>
+<text class="ts" x="262" y="239">D34</text>
+<text class="ts" x="262" y="269">D35</text>
+<text class="ts" x="262" y="299">D32</text>
+<text class="ts" x="262" y="329">D33</text>
+<text class="ts" x="262" y="359">D25</text>
+<text class="ts" x="262" y="389">D26</text>
+<text class="ts" x="262" y="419">D27</text>
+<text class="ts" x="262" y="449">D14</text>
+<text class="ts" x="262" y="479">D12</text>
+<text class="ts" x="262" y="509">D13</text>
+<text class="ts" x="262" y="539">GND</text>
+<text class="ts" x="262" y="569">VIN</text>
+
+<text class="ts" x="418" y="149" text-anchor="end">D23</text>
+<text class="ts" x="418" y="179" text-anchor="end">D22</text>
+<text class="ts" x="418" y="209" text-anchor="end">TX0</text>
+<text class="ts" x="418" y="239" text-anchor="end">RX0</text>
+<text class="ts" x="418" y="269" text-anchor="end">D21</text>
+<text class="ts" x="418" y="299" text-anchor="end">D19</text>
+<text class="ts" x="418" y="329" text-anchor="end">D18</text>
+<text class="ts" x="418" y="359" text-anchor="end">D5</text>
+<text class="ts" x="418" y="389" text-anchor="end">D17</text>
+<text class="ts" x="418" y="419" text-anchor="end">D16</text>
+<text class="ts" x="418" y="449" text-anchor="end">D4</text>
+<text class="ts" x="418" y="479" text-anchor="end">D2</text>
+<text class="ts" x="418" y="509" text-anchor="end">D15</text>
+<text class="ts" x="418" y="539" text-anchor="end">GND</text>
+<text class="ts" x="418" y="569" text-anchor="end">3V3</text>
+
+<text class="th" x="135" y="230" text-anchor="middle">делитель 1 : 2</text>
+<text class="ts" x="135" y="250" text-anchor="middle">470 к / 470 к · заряд батареи</text>
+<text class="th" x="135" y="310" text-anchor="middle">кнопки · 3 шт</text>
+<text class="ts" x="135" y="330" text-anchor="middle">меню, выбор, ОК</text>
+<text class="ts" x="135" y="352" text-anchor="middle">будят из deep sleep</text>
+
+<text class="th" x="545" y="205" text-anchor="middle">LCD 1602</text>
+<text class="ts" x="545" y="225" text-anchor="middle">по шине I2C</text>
+<text class="ts" x="545" y="247" text-anchor="middle">SCL → D22 · SDA → D21</text>
+<text class="th" x="545" y="306" text-anchor="middle">HX711</text>
+<text class="ts" x="545" y="326" text-anchor="middle">DT → D19 · SCK → D18</text>
+<text class="th" x="545" y="373" text-anchor="middle">GSM SIM800L</text>
+<text class="ts" x="545" y="393" text-anchor="middle">PWRKEY · TX2 · RX2</text>
+<text class="ts" x="545" y="415" text-anchor="middle">питание от OUT+ батареи</text>
+<text class="th" x="545" y="458" text-anchor="middle">DS18B20 × 2</text>
+<text class="ts" x="545" y="478" text-anchor="middle">улей и улица · 1-Wire</text>
+
+<text class="th" x="210" y="665" text-anchor="middle">питание 18650</text>
+<text class="ts" x="210" y="685" text-anchor="middle">TP4056 или CN3065 + MCP1700</text>
+</svg>

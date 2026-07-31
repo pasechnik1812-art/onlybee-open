@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="700" viewBox="0 0 680 700" role="img">
+<title>Питание ESP32 DevKit v1 от 18650 с контролем остатка заряда</title>
+<desc>Аккумулятор 18650 подключён к модулю заряда TP4056 с защитой, который питается от зарядного блока USB-C 5 вольт 1 ампер. С выхода OUT+ идёт шина батареи. От неё через последовательные резисторы R1 и R2 по 470 кОм собран делитель один к двум; точка между резисторами идёт на вывод GPIO34 контроллера и на конденсатор 0,1 микрофарад. Параллельно шина питает стабилизатор MCP1700 на 3,3 вольта, его выход через конденсаторы 10 и 470 микрофарад и размыкающий ключ S1 подаётся на вывод 3V3 контроллера ESP32 DevKit v1. К контроллеру также подключён разъём USB-C для питания и прошивки.</desc>
+<style>
+svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff}
+.w{fill:none;stroke:#3d4450;stroke-width:1.5}
+.wr{stroke:#3d4450;stroke-width:1.5;stroke-linecap:round}
+.wrf{fill:none;stroke:#3d4450;stroke-width:1.5;stroke-linecap:round}
+.box{fill:#fbfbfc;stroke:#3d4450;stroke-width:1.5}
+.dot{fill:#3d4450}
+.th{font-size:14px;font-weight:500;fill:#14181f}
+.ts{font-size:12px;font-weight:400;fill:#4d5663}
+</style>
+
+<text class="th" x="340" y="38" text-anchor="middle">Питание ESP32 DevKit v1 от 18650 с контролем остатка заряда</text>
+<text class="ts" x="340" y="58" text-anchor="middle">ульевые весы onlybee.ai · схема 1 из 6</text>
+
+<g class="w">
+<path d="M300 135 L300 180 M380 135 L380 180 M210 210 L250 210 M300 255 L300 310 M380 255 L380 275"/>
+<path d="M100 310 L600 310"/>
+<path d="M100 310 L100 330 M100 337 L100 360"/>
+<path d="M170 310 L170 340"/>
+<path d="M320 375 L420 375 L420 503 M420 535 L420 560"/>
+<path d="M340 375 L340 395 M340 402 L340 427"/>
+<path d="M420 465 L370 465 L370 485 M370 492 L370 517"/>
+<path d="M215 410 L215 440"/>
+<path d="M600 310 L600 330 M600 380 L600 400 M600 450 L600 480"/>
+<path d="M600 390 L480 390 L480 560"/>
+<path d="M575 390 L575 505 M575 512 L575 535"/>
+<path d="M495 635 L495 665 M300 605 L370 605"/>
+<path d="M420 503 L437 531"/>
+</g>
+
+<g class="wrf">
+<path d="M87 330 L113 330 M87 337 L113 337"/>
+<path d="M327 395 L353 395 M327 402 L353 402"/>
+<path d="M357 485 L383 485 M357 492 L383 492"/>
+<path d="M562 505 L588 505 M562 512 L588 512"/>
+</g>
+
+<g class="wr">
+<path d="M367 275 L393 275 M372 280 L388 280 M377 285 L383 285"/>
+<path d="M87 360 L113 360 M92 365 L108 365 M97 370 L103 370"/>
+<path d="M202 440 L228 440 M207 445 L223 445 M212 450 L218 450"/>
+<path d="M327 427 L353 427 M332 432 L348 432 M337 437 L343 437"/>
+<path d="M357 517 L383 517 M362 522 L378 522 M367 527 L373 527"/>
+<path d="M587 480 L613 480 M592 485 L608 485 M597 490 L603 490"/>
+<path d="M562 535 L588 535 M567 540 L583 540 M572 545 L578 545"/>
+<path d="M482 665 L508 665 M487 670 L503 670 M492 675 L498 675"/>
+</g>
+
+<g class="dot">
+<circle cx="300" cy="310" r="3.5"/><circle cx="170" cy="310" r="3.5"/><circle cx="600" cy="390" r="3.5"/><circle cx="420" cy="465" r="3.5"/><circle cx="575" cy="390" r="3.5"/><circle cx="420" cy="503" r="2.5"/><circle cx="420" cy="535" r="2.5"/>
+</g>
+
+<rect class="box" x="260" y="80" width="160" height="55" rx="4"/>
+<rect class="box" x="40" y="185" width="170" height="50" rx="4"/>
+<rect class="box" x="250" y="180" width="180" height="75" rx="4"/>
+<rect class="box" x="110" y="340" width="210" height="70" rx="4"/>
+<rect class="box" x="370" y="560" width="250" height="75" rx="4"/>
+<rect class="box" x="150" y="580" width="150" height="50" rx="4"/>
+<rect class="box" x="591" y="330" width="18" height="50" rx="2"/>
+<rect class="box" x="591" y="400" width="18" height="50" rx="2"/>
+
+<text class="th" x="340" y="105" text-anchor="middle">18650</text>
+<text class="ts" x="340" y="123" text-anchor="middle">аккумулятор 3,0–4,2 В</text>
+<text class="th" x="125" y="207" text-anchor="middle">зарядный блок USB-C</text>
+<text class="ts" x="125" y="225" text-anchor="middle">out 5 В, 1 А</text>
+<text class="th" x="340" y="205" text-anchor="middle">TP4056</text>
+<text class="ts" x="340" y="225" text-anchor="middle">модуль заряда батареи</text>
+<text class="ts" x="340" y="243" text-anchor="middle">с защитой DW01</text>
+<text class="th" x="215" y="367" text-anchor="middle">MCP1700-3302E</text>
+<text class="ts" x="215" y="387" text-anchor="middle">стабилизатор напряжения 3,3 В</text>
+<text class="th" x="495" y="588" text-anchor="middle">ESP32 DevKit v1</text>
+<text class="ts" x="495" y="608" text-anchor="middle">микроконтроллер на плате разработки</text>
+<text class="th" x="225" y="601" text-anchor="middle">USB-C</text>
+<text class="ts" x="225" y="619" text-anchor="middle">питание и прошивка</text>
+
+<text class="ts" x="306" y="153">+</text>
+<text class="ts" x="386" y="153">−</text>
+<text class="ts" x="308" y="173">B+</text>
+<text class="ts" x="388" y="173">B−</text>
+<text class="ts" x="308" y="272">OUT+</text>
+<text class="ts" x="388" y="272">OUT−</text>
+<text class="ts" x="110" y="303">шина батареи 3,0–4,2 В</text>
+<text class="ts" x="84" y="335" text-anchor="end">1 мк</text>
+<text class="ts" x="176" y="335">VIN</text>
+<text class="ts" x="326" y="368">VOUT</text>
+<text class="ts" x="221" y="427">GND</text>
+<text class="ts" x="358" y="403">10 мк</text>
+<text class="ts" x="354" y="493" text-anchor="end">470 мк</text>
+<text class="ts" x="354" y="478" text-anchor="end">+</text>
+<text class="ts" x="562" y="360" text-anchor="end">R1 470 к</text>
+<text class="ts" x="562" y="430" text-anchor="end">R2 470 к</text>
+<text class="ts" x="594" y="513">0,1 мк</text>
+<text class="ts" x="444" y="521">S1</text>
+<text class="ts" x="412" y="553" text-anchor="end">3V3</text>
+<text class="ts" x="488" y="553">GPIO34</text>
+</svg>
