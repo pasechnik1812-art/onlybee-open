@@ -1,36 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="730" viewBox="0 0 680 730" role="img">
 <title>Плата ESP32 DevKit v1: фактическая раскладка выводов и подключение модулей</title>
-<desc>В центре плата ESP32 DevKit v1 на 30 выводов, разъём USB снизу. Левый ряд сверху вниз: EN, VP, VN, D34, D35, D32, D33, D25, D26, D27, D14, D12, D13, GND, VIN. Правый ряд сверху вниз: D23, D22, TX0, RX0, D21, D19, D18, D5, D17, D16, D4, D2, D15, GND, 3V3. Слева подключены делитель замера батареи к D34 и три кнопки к D32, D33 и D25. Справа: экран LCD по шине I2C к D22 и D21, модуль HX711 к D19 и D18, модуль GSM к D5, D17 и D16, датчики температуры DS18B20 к D4. Снизу блок питания подаёт 3V3 и землю.</desc>
+<desc>В центре плата ESP32 DevKit v1 на 30 выводов: квадратный модуль ESP32-WROOM-32 в масштабе платы сверху, бортовой стабилизатор AMS1117 внизу, разъём USB выступает за нижний край платы. Левый ряд сверху вниз: EN, VP, VN, GPIO34, GPIO35, GPIO32, GPIO33, GPIO25, GPIO26, GPIO27, GPIO14, GPIO12, GPIO13, GND, VIN. Правый ряд сверху вниз: GPIO23, GPIO22, TX0, RX0, GPIO21, GPIO19, GPIO18, GPIO5, GPIO17, GPIO16, GPIO4, GPIO2, GPIO15, GND, 3V3. Слева подключены делитель замера батареи к GPIO34 и три кнопки к GPIO32, GPIO33 и GPIO25. Справа: экран LCD по шине I2C к GPIO22 и GPIO21, модуль HX711 к GPIO19 и GPIO18, модуль GSM к GPIO5, GPIO17 и GPIO16, датчики температуры DS18B20 к GPIO4. Снизу блок питания подаёт 3V3 и землю.</desc>
 <style>
 svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff}
 .w{fill:none;stroke:#3d4450;stroke-width:1.5}
 .box{fill:#fbfbfc;stroke:#3d4450;stroke-width:1.5}
 .th{font-size:14px;font-weight:500;fill:#14181f}
 .ts{font-size:12px;font-weight:400;fill:#4d5663}
+.tm{font-size:10px;font-weight:500;fill:#14181f}
+.tp{font-size:11px;font-weight:400;fill:#4d5663}
 </style>
 
 <text class="th" x="340" y="38" text-anchor="middle">Плата ESP32 DevKit v1: раскладка выводов и подключения</text>
 <text class="ts" x="340" y="58" text-anchor="middle">ульевые весы onlybee.ai · схема 4 из 6</text>
-<text class="ts" x="340" y="82" text-anchor="middle">D&lt;n&gt; = GPIO&lt;n&gt; · VP = GPIO36 · VN = GPIO39 · TX0 = GPIO1 · RX0 = GPIO3</text>
+<text class="ts" x="340" y="82" text-anchor="middle">на плате выводы подписаны коротко: D34 = GPIO34 · VP = GPIO36 · VN = GPIO39 · TX0 = GPIO1 · RX0 = GPIO3</text>
 
 <g class="w">
-<path d="M250 235 L230 235"/>
-<path d="M250 295 L230 295 M250 325 L230 325 M250 355 L230 355"/>
-<path d="M430 175 L450 175 M430 265 L450 265"/>
-<path d="M430 295 L450 295 M430 325 L450 325"/>
-<path d="M430 355 L450 355 M430 385 L450 385 M430 415 L450 415"/>
-<path d="M430 445 L450 445"/>
-<path d="M250 535 L230 535 L230 640"/>
-<path d="M430 565 L455 565 L455 625 L300 625 L300 640"/>
+<path d="M240 235 L230 235"/>
+<path d="M240 295 L230 295 M240 325 L230 325 M240 355 L230 355"/>
+<path d="M440 175 L450 175 M440 265 L450 265"/>
+<path d="M440 295 L450 295 M440 325 L450 325"/>
+<path d="M440 355 L450 355 M440 385 L450 385 M440 415 L450 415"/>
+<path d="M440 445 L450 445"/>
+<path d="M240 535 L230 535 L230 640"/>
+<path d="M440 565 L455 565 L455 625 L300 625 L300 640"/>
+<path d="M368 527 L450 540"/>
 </g>
 
-<rect class="box" x="250" y="110" width="180" height="490" rx="6"/>
-<rect class="box" x="295" y="140" width="90" height="150" rx="2"/>
-<rect class="box" x="315" y="600" width="45" height="16" rx="2"/>
+<rect class="box" x="240" y="110" width="200" height="490" rx="6"/>
+<!-- модуль WROOM: квадрат, в масштабе платы -->
+<rect class="box" x="292" y="120" width="96" height="96" rx="2"/>
+<text class="th" x="340" y="162" text-anchor="middle">ESP32</text>
+<text class="th" x="340" y="180" text-anchor="middle">WROOM-32</text>
+<text class="ts" x="340" y="248" text-anchor="middle">ESP32 DevKit v1</text>
+<rect class="box" x="316" y="515" width="52" height="24" rx="2"/>
+<text class="tm" x="342" y="531" text-anchor="middle">AMS1117</text>
+<!-- USB: разъём выступает за нижний край платы -->
+<rect class="box" x="315" y="592" width="45" height="16" rx="2"/>
+<text class="ts" x="340" y="624" text-anchor="middle">USB</text>
 
 <g class="box">
-<circle cx="250" cy="145" r="4.5"/><circle cx="250" cy="175" r="4.5"/><circle cx="250" cy="205" r="4.5"/><circle cx="250" cy="235" r="4.5"/><circle cx="250" cy="265" r="4.5"/><circle cx="250" cy="295" r="4.5"/><circle cx="250" cy="325" r="4.5"/><circle cx="250" cy="355" r="4.5"/><circle cx="250" cy="385" r="4.5"/><circle cx="250" cy="415" r="4.5"/><circle cx="250" cy="445" r="4.5"/><circle cx="250" cy="475" r="4.5"/><circle cx="250" cy="505" r="4.5"/><circle cx="250" cy="535" r="4.5"/><circle cx="250" cy="565" r="4.5"/>
-<circle cx="430" cy="145" r="4.5"/><circle cx="430" cy="175" r="4.5"/><circle cx="430" cy="205" r="4.5"/><circle cx="430" cy="235" r="4.5"/><circle cx="430" cy="265" r="4.5"/><circle cx="430" cy="295" r="4.5"/><circle cx="430" cy="325" r="4.5"/><circle cx="430" cy="355" r="4.5"/><circle cx="430" cy="385" r="4.5"/><circle cx="430" cy="415" r="4.5"/><circle cx="430" cy="445" r="4.5"/><circle cx="430" cy="475" r="4.5"/><circle cx="430" cy="505" r="4.5"/><circle cx="430" cy="535" r="4.5"/><circle cx="430" cy="565" r="4.5"/>
+<circle cx="240" cy="145" r="4.5"/><circle cx="240" cy="175" r="4.5"/><circle cx="240" cy="205" r="4.5"/><circle cx="240" cy="235" r="4.5"/><circle cx="240" cy="265" r="4.5"/><circle cx="240" cy="295" r="4.5"/><circle cx="240" cy="325" r="4.5"/><circle cx="240" cy="355" r="4.5"/><circle cx="240" cy="385" r="4.5"/><circle cx="240" cy="415" r="4.5"/><circle cx="240" cy="445" r="4.5"/><circle cx="240" cy="475" r="4.5"/><circle cx="240" cy="505" r="4.5"/><circle cx="240" cy="535" r="4.5"/><circle cx="240" cy="565" r="4.5"/>
+<circle cx="440" cy="145" r="4.5"/><circle cx="440" cy="175" r="4.5"/><circle cx="440" cy="205" r="4.5"/><circle cx="440" cy="235" r="4.5"/><circle cx="440" cy="265" r="4.5"/><circle cx="440" cy="295" r="4.5"/><circle cx="440" cy="325" r="4.5"/><circle cx="440" cy="355" r="4.5"/><circle cx="440" cy="385" r="4.5"/><circle cx="440" cy="415" r="4.5"/><circle cx="440" cy="445" r="4.5"/><circle cx="440" cy="475" r="4.5"/><circle cx="440" cy="505" r="4.5"/><circle cx="440" cy="535" r="4.5"/><circle cx="440" cy="565" r="4.5"/>
 </g>
 
 <rect class="box" x="40" y="210" width="190" height="50" rx="4"/>
@@ -41,40 +52,37 @@ svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:
 <rect class="box" x="450" y="435" width="190" height="55" rx="4"/>
 <rect class="box" x="90" y="640" width="240" height="60" rx="4"/>
 
-<text class="ts" x="340" y="215" text-anchor="middle" transform="rotate(-90 340 215)">ESP32-WROOM-32</text>
-<text class="ts" x="368" y="613">USB</text>
+<text class="tp" x="252" y="149">EN</text>
+<text class="tp" x="252" y="179">VP</text>
+<text class="tp" x="252" y="209">VN</text>
+<text class="tp" x="252" y="239">GPIO34</text>
+<text class="tp" x="252" y="269">GPIO35</text>
+<text class="tp" x="252" y="299">GPIO32</text>
+<text class="tp" x="252" y="329">GPIO33</text>
+<text class="tp" x="252" y="359">GPIO25</text>
+<text class="tp" x="252" y="389">GPIO26</text>
+<text class="tp" x="252" y="419">GPIO27</text>
+<text class="tp" x="252" y="449">GPIO14</text>
+<text class="tp" x="252" y="479">GPIO12</text>
+<text class="tp" x="252" y="509">GPIO13</text>
+<text class="tp" x="252" y="539">GND</text>
+<text class="tp" x="252" y="569">VIN</text>
 
-<text class="ts" x="262" y="149">EN</text>
-<text class="ts" x="262" y="179">VP</text>
-<text class="ts" x="262" y="209">VN</text>
-<text class="ts" x="262" y="239">D34</text>
-<text class="ts" x="262" y="269">D35</text>
-<text class="ts" x="262" y="299">D32</text>
-<text class="ts" x="262" y="329">D33</text>
-<text class="ts" x="262" y="359">D25</text>
-<text class="ts" x="262" y="389">D26</text>
-<text class="ts" x="262" y="419">D27</text>
-<text class="ts" x="262" y="449">D14</text>
-<text class="ts" x="262" y="479">D12</text>
-<text class="ts" x="262" y="509">D13</text>
-<text class="ts" x="262" y="539">GND</text>
-<text class="ts" x="262" y="569">VIN</text>
-
-<text class="ts" x="418" y="149" text-anchor="end">D23</text>
-<text class="ts" x="418" y="179" text-anchor="end">D22</text>
-<text class="ts" x="418" y="209" text-anchor="end">TX0</text>
-<text class="ts" x="418" y="239" text-anchor="end">RX0</text>
-<text class="ts" x="418" y="269" text-anchor="end">D21</text>
-<text class="ts" x="418" y="299" text-anchor="end">D19</text>
-<text class="ts" x="418" y="329" text-anchor="end">D18</text>
-<text class="ts" x="418" y="359" text-anchor="end">D5</text>
-<text class="ts" x="418" y="389" text-anchor="end">D17</text>
-<text class="ts" x="418" y="419" text-anchor="end">D16</text>
-<text class="ts" x="418" y="449" text-anchor="end">D4</text>
-<text class="ts" x="418" y="479" text-anchor="end">D2</text>
-<text class="ts" x="418" y="509" text-anchor="end">D15</text>
-<text class="ts" x="418" y="539" text-anchor="end">GND</text>
-<text class="ts" x="418" y="569" text-anchor="end">3V3</text>
+<text class="tp" x="428" y="149" text-anchor="end">GPIO23</text>
+<text class="tp" x="428" y="179" text-anchor="end">GPIO22</text>
+<text class="tp" x="428" y="209" text-anchor="end">TX0</text>
+<text class="tp" x="428" y="239" text-anchor="end">RX0</text>
+<text class="tp" x="428" y="269" text-anchor="end">GPIO21</text>
+<text class="tp" x="428" y="299" text-anchor="end">GPIO19</text>
+<text class="tp" x="428" y="329" text-anchor="end">GPIO18</text>
+<text class="tp" x="428" y="359" text-anchor="end">GPIO5</text>
+<text class="tp" x="428" y="389" text-anchor="end">GPIO17</text>
+<text class="tp" x="428" y="419" text-anchor="end">GPIO16</text>
+<text class="tp" x="428" y="449" text-anchor="end">GPIO4</text>
+<text class="tp" x="428" y="479" text-anchor="end">GPIO2</text>
+<text class="tp" x="428" y="509" text-anchor="end">GPIO15</text>
+<text class="tp" x="428" y="539" text-anchor="end">GND</text>
+<text class="tp" x="428" y="569" text-anchor="end">3V3</text>
 
 <text class="th" x="135" y="230" text-anchor="middle">делитель 1 : 2</text>
 <text class="ts" x="135" y="250" text-anchor="middle">470 к / 470 к · заряд батареи</text>
@@ -84,14 +92,18 @@ svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:
 
 <text class="th" x="545" y="205" text-anchor="middle">LCD 1602</text>
 <text class="ts" x="545" y="225" text-anchor="middle">по шине I2C</text>
-<text class="ts" x="545" y="247" text-anchor="middle">SCL → D22 · SDA → D21</text>
+<text class="ts" x="545" y="247" text-anchor="middle">SCL → GPIO22 · SDA → GPIO21</text>
 <text class="th" x="545" y="306" text-anchor="middle">HX711</text>
-<text class="ts" x="545" y="326" text-anchor="middle">DT → D19 · SCK → D18</text>
+<text class="ts" x="545" y="326" text-anchor="middle">DT → GPIO19 · SCK → GPIO18</text>
 <text class="th" x="545" y="373" text-anchor="middle">GSM SIM800L</text>
 <text class="ts" x="545" y="393" text-anchor="middle">PWRKEY · TX2 · RX2</text>
 <text class="ts" x="545" y="415" text-anchor="middle">питание от OUT+ батареи</text>
 <text class="th" x="545" y="458" text-anchor="middle">DS18B20 × 2</text>
 <text class="ts" x="545" y="478" text-anchor="middle">улей и улица · 1-Wire</text>
+
+<text class="ts" x="456" y="544">AMS1117 — стабилизатор 3,3 В</text>
+<text class="ts" x="456" y="559">на плате: питает от USB;</text>
+<text class="ts" x="456" y="574">от батареи — MCP1700 + S1</text>
 
 <text class="th" x="210" y="665" text-anchor="middle">питание 18650</text>
 <text class="ts" x="210" y="685" text-anchor="middle">TP4056 или CN3065 + MCP1700</text>

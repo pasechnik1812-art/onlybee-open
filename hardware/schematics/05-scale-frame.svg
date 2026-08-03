@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="775" viewBox="0 0 680 775" role="img">
+<title>Конструкция весов: платформа и датчики</title>
+<desc>Вверху — разрез платформы по датчику: два щита водостойкой фанеры 15–18 миллиметров. Тензодатчик-опора YZC-161E целиком закреплён на нижнем щите двумя винтами через шайбы-проставки 2–3 миллиметра; в центре корпуса — выпирающий выступ, единственная точка контакта, на которую опирается верхний щит с ульем. Под язычком датчика остаётся зазор для прогиба; при перегрузе язычок ложится на нижний щит, что защищает датчик. Внизу — вид снизу: щит 45 на 45 сантиметров, датчики по углам выступом вверх, жгуты проводов сходятся к отверстию в центре, под которым закреплена распаячная коробка IP55 с гермовводом.</desc>
+<style>
+svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff}
+.w{fill:none;stroke:#3d4450;stroke-width:1.5}
+.wd{fill:none;stroke:#3d4450;stroke-width:1.5;stroke-dasharray:4 3}
+.box{fill:#fbfbfc;stroke:#3d4450;stroke-width:1.5}
+.ply{fill:#f1ede6;stroke:#3d4450;stroke-width:1.5}
+.sens{fill:#e7e9ec;stroke:#3d4450;stroke-width:1.5}
+.dot{fill:#3d4450}
+.th{font-size:14px;font-weight:500;fill:#14181f}
+.ts{font-size:12px;font-weight:400;fill:#4d5663}
+.tw{font-size:12px;font-weight:500;fill:#a33a2c}
+</style>
+
+<text class="th" x="340" y="38" text-anchor="middle">Конструкция весов: платформа и датчики</text>
+<text class="ts" x="340" y="58" text-anchor="middle">ульевые весы onlybee.ai · схема 5 из 6</text>
+
+<!-- ── Разрез ── -->
+<text class="th" x="40" y="95">Разрез по датчику</text>
+<text class="ts" x="180" y="95">— одинаково во всех четырёх углах</text>
+
+<!-- вес улья -->
+<path class="w" d="M255 118 L255 138"/>
+<path class="dot" d="M255 146 L249 136 L261 136 Z"/>
+<text class="ts" x="268" y="132">вес улья</text>
+
+<!-- верхний щит: лежит на выступе датчика -->
+<rect class="ply" x="60" y="200" width="390" height="20"/>
+
+<!-- датчик-опора: корпус на шайбах на нижнем щите, выступ в центре -->
+<rect class="box" x="225" y="220" width="30" height="11" rx="2"/>
+<rect class="sens" x="140" y="231" width="200" height="14"/>
+<rect class="box" x="150" y="245" width="24" height="5"/>
+<rect class="box" x="150" y="250" width="24" height="5"/>
+<rect class="box" x="306" y="245" width="24" height="5"/>
+<rect class="box" x="306" y="250" width="24" height="5"/>
+<!-- винты: сквозь корпус и шайбы в нижний щит -->
+<rect class="box" x="156" y="226" width="12" height="5"/>
+<rect class="box" x="312" y="226" width="12" height="5"/>
+<path class="w" d="M162 231 L162 266 M318 231 L318 266"/>
+
+<!-- нижний щит -->
+<rect class="ply" x="60" y="255" width="390" height="20"/>
+
+<!-- зазор под язычком -->
+<path class="w" d="M112 250 L185 250"/>
+<path class="w" d="M190 245 L190 255"/>
+<text class="tw" x="52" y="231">зазор</text>
+<text class="tw" x="52" y="246">2–3 мм</text>
+
+<!-- выноски разреза -->
+<path class="w" d="M450 210 L470 210"/>
+<text class="ts" x="476" y="205">верхний щит — под улей,</text>
+<text class="ts" x="476" y="220">фанера ФСФ 15–18 мм</text>
+<path class="w" d="M255 225 L470 243"/>
+<text class="ts" x="476" y="240">выступ («пятак») в центре —</text>
+<text class="ts" x="476" y="255">единственная точка контакта:</text>
+<text class="ts" x="476" y="270">на него давит верхний щит</text>
+<path class="w" d="M340 238 L470 296"/>
+<text class="ts" x="476" y="293">корпус датчика — целиком на</text>
+<text class="ts" x="476" y="308">нижнем щите, двумя винтами</text>
+<path class="w" d="M330 250 L470 336"/>
+<text class="ts" x="476" y="333">шайбы-проставки 2–3 мм:</text>
+<text class="ts" x="476" y="348">зазор под язычком — прогиб</text>
+<text class="ts" x="476" y="363">и защита от перегруза</text>
+<text class="ts" x="60" y="295">нижний щит — основание, торцы — олифой</text>
+
+<text class="ts" x="60" y="385" font-style="italic">Датчик меряет прогиб язычка под выступом. Верхний щит опирается ТОЛЬКО на выступы</text>
+<text class="ts" x="60" y="403" font-style="italic">четырёх датчиков — ляжет на корпус или крепёж, показывать не будет. Проверка до</text>
+<text class="ts" x="60" y="421" font-style="italic">электроники: щит под рукой чуть проседает и возвращается.</text>
+
+<!-- ── Вид снизу ── -->
+<text class="th" x="40" y="453">Вид снизу</text>
+
+<rect class="ply" x="100" y="467" width="280" height="280"/>
+
+<!-- датчики по углам -->
+<rect class="sens" x="112" y="479" width="54" height="26"/>
+<rect class="sens" x="314" y="479" width="54" height="26"/>
+<rect class="sens" x="112" y="713" width="54" height="26"/>
+<rect class="sens" x="314" y="713" width="54" height="26"/>
+
+<!-- жгуты к центру -->
+<g class="w">
+<path d="M166 505 L226 593"/>
+<path d="M314 505 L254 593"/>
+<path d="M166 713 L226 621"/>
+<path d="M314 713 L254 621"/>
+</g>
+
+<!-- коробка по центру, отверстие под ней, гермоввод на левой стенке -->
+<rect class="box" x="196" y="563" width="88" height="88"/>
+<circle class="wd" cx="240" cy="607" r="9" fill="none"/>
+<rect class="box" x="188" y="599" width="8" height="16"/>
+
+<!-- размер -->
+<path class="w" d="M100 765 L380 765"/>
+<path class="dot" d="M100 765 L107 762 L107 768 Z"/>
+<path class="dot" d="M380 765 L373 762 L373 768 Z"/>
+<text class="ts" x="240" y="760" text-anchor="middle">45 см — под Дадан на 12 рамок; размер берите под свой улей</text>
+
+<!-- выноски вида снизу -->
+<path class="w" d="M368 492 L420 492"/>
+<text class="ts" x="426" y="487">датчики по углам: корпусом</text>
+<text class="ts" x="426" y="502">в углубления, выступом вверх</text>
+<path class="w" d="M284 585 L420 545"/>
+<text class="ts" x="426" y="540">распаячная коробка IP55</text>
+<text class="ts" x="426" y="555">~85×85×40 — вся электроника</text>
+<path class="w" d="M247 614 L420 614"/>
+<text class="ts" x="426" y="609">отверстие в щите по центру:</text>
+<text class="ts" x="426" y="624">жгуты уходят вниз, в коробку</text>
+<path class="w" d="M192 615 L192 667 L420 667"/>
+<text class="ts" x="426" y="662">гермоввод PG7 — влага</text>
+<text class="ts" x="426" y="677">внутрь не попадает</text>
+<path class="w" d="M296 725 L420 725"/>
+<text class="ts" x="426" y="720">запас жгута 5–10 см</text>
+<text class="ts" x="426" y="735">на пайку и переделки</text>
+</svg>

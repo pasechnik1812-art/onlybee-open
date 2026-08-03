@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="600" viewBox="0 0 680 600" role="img">
+<title>Подключение HX711 и датчиков к ESP32</title>
+<desc>Слева плата ESP32 DevKit v1: квадратный модуль ESP32-WROOM-32, бортовой стабилизатор AMS1117 и разъём USB, выступающий за нижний край. Пины на правой стороне платы, как на схеме 4: 3V3, GND, GPIO19, GPIO18. Правее — плата HX711: её левая сторона соединяется с ESP32 четырьмя проводами (VCC на 3V3, GND на GND, DT на GPIO19, SCK на GPIO18), а правая сторона выводами E плюс, E минус, A минус, A плюс идёт на мост из четырёх тензодатчиков (схема 2), показанный справа. Питать HX711 нужно строго от 3,3 вольт: при питании 5 вольт линия DT подаст 5 вольт на вход ESP32 и может повредить плату.</desc>
+<style>
+svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff}
+.w{fill:none;stroke:#3d4450;stroke-width:1.5}
+.box{fill:#fbfbfc;stroke:#3d4450;stroke-width:1.5}
+.th{font-size:14px;font-weight:500;fill:#14181f}
+.ts{font-size:12px;font-weight:400;fill:#4d5663}
+.tm{font-size:10px;font-weight:500;fill:#14181f}
+.tw{font-size:12px;font-weight:500;fill:#a33a2c}
+</style>
+
+<text class="th" x="340" y="38" text-anchor="middle">Подключение HX711 и датчиков к ESP32</text>
+<text class="ts" x="340" y="58" text-anchor="middle">ульевые весы onlybee.ai · схема 3 из 6</text>
+
+<g class="w">
+<path d="M170 200 L250 200 M170 225 L250 225 M170 250 L250 250 M170 275 L250 275"/>
+<path d="M390 200 L470 200 M390 225 L470 225 M390 250 L470 250 M390 275 L470 275"/>
+</g>
+
+<!-- плата ESP32 DevKit v1: пины справа, как на схеме 4 -->
+<rect class="box" x="40" y="105" width="130" height="290" rx="6"/>
+<text class="ts" x="105" y="98" text-anchor="middle">ESP32 DevKit v1</text>
+<!-- модуль WROOM: квадрат, в масштабе платы -->
+<rect class="box" x="52" y="115" width="80" height="80" rx="2"/>
+<text class="tm" x="92" y="150" text-anchor="middle">ESP32</text>
+<text class="tm" x="92" y="165" text-anchor="middle">WROOM-32</text>
+<!-- пины -->
+<g class="box">
+<circle cx="170" cy="200" r="4.5"/><circle cx="170" cy="225" r="4.5"/><circle cx="170" cy="250" r="4.5"/><circle cx="170" cy="275" r="4.5"/>
+</g>
+<text class="ts" x="158" y="204" text-anchor="end">3V3</text>
+<text class="ts" x="158" y="229" text-anchor="end">GND</text>
+<text class="ts" x="158" y="254" text-anchor="end">GPIO19</text>
+<text class="ts" x="158" y="279" text-anchor="end">GPIO18</text>
+<!-- бортовой стабилизатор -->
+<rect class="box" x="75" y="310" width="60" height="24" rx="2"/>
+<text class="tm" x="105" y="326" text-anchor="middle">AMS1117</text>
+<!-- USB: разъём выступает за край платы -->
+<rect class="box" x="83" y="389" width="44" height="16" rx="2"/>
+<text class="ts" x="105" y="420" text-anchor="middle">USB</text>
+
+<text class="ts" x="210" y="193" text-anchor="middle">3,3 В</text>
+<text class="ts" x="210" y="243" text-anchor="middle">данные</text>
+<text class="ts" x="210" y="268" text-anchor="middle">такт</text>
+
+<rect class="box" x="250" y="140" width="140" height="155" rx="4"/>
+<text class="th" x="320" y="165" text-anchor="middle">HX711</text>
+<text class="ts" x="320" y="183" text-anchor="middle">усилитель-АЦП</text>
+<text class="ts" x="258" y="204">VCC</text>
+<text class="ts" x="258" y="229">GND</text>
+<text class="ts" x="258" y="254">DT</text>
+<text class="ts" x="258" y="279">SCK</text>
+<text class="ts" x="382" y="204" text-anchor="end">E+</text>
+<text class="ts" x="382" y="229" text-anchor="end">E−</text>
+<text class="ts" x="382" y="254" text-anchor="end">A−</text>
+<text class="ts" x="382" y="279" text-anchor="end">A+</text>
+
+<rect class="box" x="470" y="140" width="170" height="155" rx="4"/>
+<text class="th" x="555" y="165" text-anchor="middle">Мост Уитстона</text>
+<text class="ts" x="555" y="183" text-anchor="middle">4 тензодатчика · схема 2</text>
+<text class="ts" x="478" y="204">E+</text>
+<text class="ts" x="478" y="229">E−</text>
+<text class="ts" x="478" y="254">A−</text>
+<text class="ts" x="478" y="279">A+</text>
+
+<text class="tw" x="40" y="465">⚠ Питание HX711 — строго от 3V3, не от 5V/VIN: при питании 5 В линия DT подаёт 5 В</text>
+<text class="tw" x="40" y="483">на вход ESP32 и может повредить плату.</text>
+<text class="ts" x="40" y="513">На плате выводы подписаны коротко: D19 = GPIO19, D18 = GPIO18.</text>
+<text class="ts" x="40" y="531">AMS1117 — бортовой стабилизатор 3,3 В: питает плату при работе от USB. При питании</text>
+<text class="ts" x="40" y="549">от батареи работает внешний MCP1700 через ключ S1 (схема 1) — два стабилизатора</text>
+<text class="ts" x="40" y="567">не должны работать на пин 3V3 одновременно.</text>
+<text class="ts" x="40" y="585">Линия SCK может быть общей для нескольких HX711. Провода — до 1,5–2 м.</text>
+</svg>

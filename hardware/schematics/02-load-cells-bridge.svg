@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="680" viewBox="0 0 680 680" role="img">
+<title>Соединение тензодатчиков в мост Уитстона</title>
+<desc>Четыре полумостовых тензодатчика по углам платформы соединяются в мост Уитстона и подключаются к плате HX711. Средний, сигнальный провод каждого датчика (красный) идёт на свой контакт платы: левый верхний на E минус, правый верхний на A плюс, левый нижний на A минус, правый нижний на E плюс. Крайние провода соединяют соседние датчики: белые — по горизонтали верхнюю и нижнюю пару, чёрные — по вертикали левую и правую пару. Раскладка цветов у разных производителей различается, сверяйтесь со схемой из вашего комплекта.</desc>
+<style>
+svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff}
+.box{fill:#fbfbfc;stroke:#3d4450;stroke-width:1.5}
+.th{font-size:14px;font-weight:500;fill:#14181f}
+.ts{font-size:12px;font-weight:400;fill:#4d5663}
+.tr{font-size:14px;font-weight:600;fill:#c0392b}
+.wred{fill:none;stroke:#c0392b;stroke-width:2.5}
+.wblk{fill:none;stroke:#14181f;stroke-width:2.5}
+.wwc{fill:none;stroke:#9aa0a8;stroke-width:4.5}
+.wwf{fill:none;stroke:#ffffff;stroke-width:2}
+</style>
+
+<text class="th" x="340" y="38" text-anchor="middle">Соединение тензодатчиков в мост Уитстона</text>
+<text class="ts" x="340" y="58" text-anchor="middle">ульевые весы onlybee.ai · схема 2 из 6</text>
+
+<!-- белые: крайние, горизонтальные пары -->
+<path class="wwc" d="M115 250 L115 295 L565 295 L565 250"/>
+<path class="wwf" d="M115 250 L115 295 L565 295 L565 250"/>
+<path class="wwc" d="M115 430 L115 385 L565 385 L565 430"/>
+<path class="wwf" d="M115 430 L115 385 L565 385 L565 430"/>
+
+<!-- чёрные: крайние, вертикальные пары -->
+<path class="wblk" d="M75 250 L75 430"/>
+<path class="wblk" d="M605 250 L605 430"/>
+
+<!-- красные: средний провод каждого угла на свой контакт HX711 -->
+<path class="wred" d="M190 215 L285 215 L285 150"/>
+<path class="wred" d="M490 215 L405 215 L405 150"/>
+<path class="wred" d="M190 465 L325 465 L325 150"/>
+<path class="wred" d="M490 465 L365 465 L365 150"/>
+
+<rect class="box" x="250" y="80" width="180" height="70" rx="4"/>
+<text class="th" x="340" y="103" text-anchor="middle">HX711</text>
+<text class="ts" x="340" y="120" text-anchor="middle">усилитель-АЦП весов</text>
+<text class="ts" x="285" y="142" text-anchor="middle">E−</text>
+<text class="ts" x="325" y="142" text-anchor="middle">A−</text>
+<text class="ts" x="365" y="142" text-anchor="middle">E+</text>
+<text class="ts" x="405" y="142" text-anchor="middle">A+</text>
+
+<rect class="box" x="40" y="180" width="150" height="70" rx="4"/>
+<text class="th" x="115" y="202" text-anchor="middle">Левый верхний</text>
+<text class="ts" x="115" y="219" text-anchor="middle">датчик</text>
+<text class="tr" x="115" y="241" text-anchor="middle">E−</text>
+
+<rect class="box" x="490" y="180" width="150" height="70" rx="4"/>
+<text class="th" x="565" y="202" text-anchor="middle">Правый верхний</text>
+<text class="ts" x="565" y="219" text-anchor="middle">датчик</text>
+<text class="tr" x="565" y="241" text-anchor="middle">A+</text>
+
+<rect class="box" x="40" y="430" width="150" height="70" rx="4"/>
+<text class="th" x="115" y="452" text-anchor="middle">Левый нижний</text>
+<text class="ts" x="115" y="469" text-anchor="middle">датчик</text>
+<text class="tr" x="115" y="491" text-anchor="middle">A−</text>
+
+<rect class="box" x="490" y="430" width="150" height="70" rx="4"/>
+<text class="th" x="565" y="452" text-anchor="middle">Правый нижний</text>
+<text class="ts" x="565" y="469" text-anchor="middle">датчик</text>
+<text class="tr" x="565" y="491" text-anchor="middle">E+</text>
+
+<text class="ts" x="340" y="545" text-anchor="middle">У каждого датчика три провода: средний — на плату, крайние — «кольцом» к соседям.</text>
+
+<path class="wred" d="M60 575 L100 575"/>
+<text class="ts" x="110" y="580">красный — средний (сигнальный) провод датчика → на свой контакт HX711</text>
+<path class="wwc" d="M60 601 L100 601"/>
+<path class="wwf" d="M60 601 L100 601"/>
+<text class="ts" x="110" y="606">белый — крайний, соединяет соседние датчики по горизонтали (верхняя и нижняя пары)</text>
+<path class="wblk" d="M60 627 L100 627"/>
+<text class="ts" x="110" y="632">чёрный — крайний, соединяет датчики по вертикали (левая и правая пары)</text>
+
+<text class="ts" x="340" y="663" text-anchor="middle" font-style="italic">Раскладка цветов у производителей различается — сверяйте со схемой из вашего комплекта.</text>
+</svg>

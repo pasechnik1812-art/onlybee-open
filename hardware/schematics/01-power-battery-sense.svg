@@ -10,6 +10,7 @@ svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:
 .dot{fill:#3d4450}
 .th{font-size:14px;font-weight:500;fill:#14181f}
 .ts{font-size:12px;font-weight:400;fill:#4d5663}
+.tm{font-size:10px;font-weight:500;fill:#14181f}
 </style>
 
 <text class="th" x="340" y="38" text-anchor="middle">Питание ESP32 DevKit v1 от 18650 с контролем остатка заряда</text>
@@ -71,8 +72,14 @@ svg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:
 <text class="ts" x="340" y="243" text-anchor="middle">с защитой DW01</text>
 <text class="th" x="215" y="367" text-anchor="middle">MCP1700-3302E</text>
 <text class="ts" x="215" y="387" text-anchor="middle">стабилизатор напряжения 3,3 В</text>
-<text class="th" x="495" y="588" text-anchor="middle">ESP32 DevKit v1</text>
-<text class="ts" x="495" y="608" text-anchor="middle">микроконтроллер на плате разработки</text>
+<text class="th" x="420" y="590" text-anchor="middle">ESP32</text>
+<text class="th" x="420" y="608" text-anchor="middle">DevKit v1</text>
+<rect class="box" x="478" y="586" width="52" height="20" rx="2"/>
+<text class="tm" x="504" y="600" text-anchor="middle">AMS1117</text>
+<rect class="box" x="555" y="574" width="47" height="47" rx="2"/>
+<text class="tm" x="578" y="594" text-anchor="middle">ESP32</text>
+<text class="tm" x="578" y="608" text-anchor="middle">WROOM</text>
+<rect class="box" x="356" y="597" width="16" height="16" rx="2"/>
 <text class="th" x="225" y="601" text-anchor="middle">USB-C</text>
 <text class="ts" x="225" y="619" text-anchor="middle">питание и прошивка</text>
 
