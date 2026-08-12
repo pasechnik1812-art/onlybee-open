@@ -12,8 +12,12 @@
 | 3 | Подключение HX711 и датчиков к ESP32 | [03-hx711-sensors.svg](03-hx711-sensors.svg) | ✅ |
 | 4 | Общая схема: раскладка выводов, LCD, GSM, кнопки, датчики | [04-full-wiring.svg](04-full-wiring.svg) | ✅ |
 | 5 | Конструкция весов (платформа, подульевая рама) | [05-scale-frame.svg](05-scale-frame.svg) | ✅ |
-| 6 | Коробка электроники под 3D-печать | [../enclosure/scale-box.scad](../enclosure/scale-box.scad) | ✅ модель |
+| 6 | Коробка электроники под 3D-печать | не опубликована | ⬜ модель в работе |
 | 7 | Топология связи: узлы, шлюз ESP-NOW, аплинк | `07-link-topology.svg` | ⬜ |
+
+Схемы 01/01b/02/03/05 встроены в веб-гайды `/learn/tech` как статические копии в
+`apps/web/public/schematics/` — при правке схемы обновить копию:
+`cp hardware/schematics/*.svg apps/web/public/schematics/` (04 на сайт не идёт).
 
 Архитектура связи (узел напрямую по Wi-Fi / шлюз ESP-NOW с одной симкой) — раздел
 «Архитектура связи» в [`docs/specs/scale-provisioning.md`](../../docs/specs/scale-provisioning.md),
