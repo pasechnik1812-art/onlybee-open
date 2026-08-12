@@ -13,7 +13,6 @@
 | [`hardware/firmware/`](hardware/firmware/) | Прошивки ESP32: узел весов (Wi-Fi напрямую), в планах — шлюз Wi-Fi/GSM |
 | [`hardware/schematics/`](hardware/schematics/) | Схемы распайки: питание, датчики, полная сборка |
 | [`hardware/bom.md`](hardware/bom.md) | Перечень компонентов с ценами |
-| [`hardware/enclosure/`](hardware/enclosure/) | 3D-корпус для печати (OpenSCAD) |
 
 ## Как это работает
 
